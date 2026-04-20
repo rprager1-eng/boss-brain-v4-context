@@ -3,7 +3,22 @@
 **Purpose:** Every Council session (Morning 5 AM ET, Evening 7 PM ET) — Claude, Codex, and Perplexity MUST read this file BEFORE producing their proposals. This is the authoritative snapshot of what exists, what's live, what's paper, what's blocked. Cold-start proposals that contradict this file will be rejected by the synthesis agent.
 
 **Maintained by:** Perplexity Computer (auto-updated each Sunday by Weekly Review cron).
-**Last updated:** 2026-04-17 — initial seed.
+**Last updated:** 2026-04-20 — public mirror added, kalshi_weather_nyc human-ratified, telemetry plan approved.
+
+---
+
+## 0. Ground-Truth Mirror (READ THIS)
+
+The canonical Boss Brain v4 code repo (`rprager1-eng/boss-brain-v4`) is **private**. The Council cron harness has no GitHub auth and cannot read it. A dedicated **public mirror** exists for Council context only:
+
+- Repo: [rprager1-eng/boss-brain-v4-context](https://github.com/rprager1-eng/boss-brain-v4-context)
+- Fetch pattern: `https://raw.githubusercontent.com/rprager1-eng/boss-brain-v4-context/main/{path}`
+- Files mirrored: `README.md`, `TREATY.md`, `council/CONTEXT.md` (this file), `council/pending_approvals.md`
+- NO secrets, NO trade data, NO capital flow, NO signal ledger
+- Human-approved 2026-04-20 via Telegram msg 859 ratification ("i approve all, execute")
+- Sync: updated whenever any of the 4 mirrored files changes on `main` of the private repo
+
+Council subagents MUST fetch from this mirror, never the private repo. If the mirror URL returns non-200, escalate rather than fabricate context.
 
 ---
 
